@@ -52,12 +52,21 @@ The topic coherence evaluation indicated that NMF with six topics achieved the h
 
 The identified topics include identity theft, consumer privacy, inaccurate credit reports, late payment disputes, debt collection and mortgage-related complaints.
 
+## Repository Contents
+
+The repository contains the notebooks from the different project phases:
+
+- **[Phase 2 – NLP Analysis Notebook](IU_Data_Analysis_NLP_Phase2.ipynb):** Previous project version and analysis.
+- **[Phase 3 – Final Notebook](IU_Data_Analysis_NLP_Phase3_Final.ipynb):** Final project version with the completed analysis.
+
 ## How to Run
 
-1. Open the Jupyter Notebook `IU_Data_Analysis_NLP_Phase2.ipynb`.
-2. Upload or open it in Google Colab.
+1. Open the notebook **IU_Data_Analysis_NLP_Phase3_Final.ipynb** from this repository.
+2. Open it in Google Colab.
 3. Run the code cells sequentially.
-4. Install the required libraries if necessary.
+4. Install the required Python libraries if necessary.
+
+The dataset is loaded from the public CSV source specified in the notebook.
 
 ## Limitations
 
